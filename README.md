@@ -116,6 +116,10 @@ Alle Bilder stammen aus der Geodateninfrastruktur Berlin, abgerufen über die am
 WMS-Schnittstellen: 56 Dienste aus 43 Jahrgängen, von `luftbild_1928_04` über `dop_2002` bis
 `truedop_2026`, dazu `berlinermauer` zur Prüfung der Einpassung entlang der Grenze.
 
+Die vollständige Liste aller 56 Dienste mit ihrem Eintrag im Berliner Open-Data-Portal steht
+in **[datensaetze.md](datensaetze.md)**. Die Zuordnung ist nicht geraten: Sie läuft über die
+WMS-Adresse, die in den Katalogeinträgen als Ressource hinterlegt ist.
+
 Quelle: Geoportal Berlin, Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen.
 Lizenz der Bilddaten: **Datenlizenz Deutschland – Zero 2.0** (dl-de/zero-2.0).
 
