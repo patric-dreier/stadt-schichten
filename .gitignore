@@ -1,0 +1,16 @@
+# Keine Bilder ins Repository. Sie gehoeren dem Land Berlin, stehen unter
+# dl-de/zero-2.0 und lassen sich mit diesen Skripten jederzeit neu erzeugen.
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.webp
+*.avif
+Ausschnitte/
+luftbilder/
+# Betriebsreste
+.DS_Store
+__pycache__/
+*.pyc
+.venv/

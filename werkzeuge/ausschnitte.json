@@ -1,0 +1,160 @@
+{
+ "potsdamer-platz": {
+  "name": "Ausschnitt_Potsdamer-Platz_1144x700m",
+  "bbox": [
+   389020,
+   5818697,
+   390164,
+   5819397
+  ],
+  "mitte_wgs84": [
+   52.5104203,
+   13.3727761
+  ],
+  "beschreibung": "rund um Potsdamer Platz / Sony Center / Philharmonie / Leipziger Platz / Tiergarten (Sued)",
+  "herkunft": "aus deinem Google-Maps-Link (Kartenhoehe ca. 700 m)"
+ },
+ "test2-spreebogen": {
+  "name": "Ausschnitt_Test2_Spreebogen-Reichstag_1144x700m",
+  "bbox": [
+   389010,
+   5819890,
+   390154,
+   5820590
+  ],
+  "mitte_wgs84": [
+   52.5211,
+   13.3726
+  ],
+  "beschreibung": "Spreebogen: Reichstag, Platz der Republik, Paul-Loebe- und Marie-Elisabeth-Lueders-Haus, Spreebogenpark, Kanzleramt (Hauptbahnhof knapp nordlich ausserhalb)",
+  "herkunft": "automatisch gewaehlt: viele Jahrgaenge (16 vollstaendig 1953-1999) + starke Veraenderung (Zerstoerung, Mauer, Regierungsviertel, Hauptbahnhof)"
+ },
+ "checkpoint-charlie": {
+  "name": "Ausschnitt_Checkpoint-Charlie_Friedrichstrasse_1144x700m",
+  "bbox": [
+   390228,
+   5818409,
+   391372,
+   5819109
+  ],
+  "mitte_wgs84": [
+   52.508,
+   13.391
+  ],
+  "beschreibung": "Checkpoint Charlie und Friedrichstrasse (Mauerubergang zwischen Kreuzberg und Mitte)",
+  "herkunft": "von Claude ausgewahlt: viel Veranderung im Stadtbild und viele Jahrgange (zeitgeschichtlicher Ort)",
+  "min_seite": 0
+ },
+ "gleisdreieck": {
+  "name": "Ausschnitt_Gleisdreieck_Anhalter-Bahnhof_1144x700m",
+  "bbox": [
+   389295,
+   5817706,
+   390439,
+   5818406
+  ],
+  "mitte_wgs84": [
+   52.5015,
+   13.3775
+  ],
+  "beschreibung": "Gleisdreieck und Anhalter Bahnhof: ehemalige Bahnflachen, heute Park (Kreuzberg/Tiergarten)",
+  "herkunft": "von Claude ausgewahlt: viel Veranderung im Stadtbild und viele Jahrgange (zeitgeschichtlicher Ort)",
+  "min_seite": 0
+ },
+ "hansaviertel": {
+  "name": "Ausschnitt_Hansaviertel_1144x700m",
+  "bbox": [
+   386826,
+   5819598,
+   387970,
+   5820298
+  ],
+  "mitte_wgs84": [
+   52.518,
+   13.3405
+  ],
+  "beschreibung": "Hansaviertel und Tiergarten-Nord: im Krieg zerstort, ab 1957 als Interbau-Viertel neu gebaut",
+  "herkunft": "von Claude ausgewahlt: viel Veranderung im Stadtbild und viele Jahrgange (zeitgeschichtlicher Ort)",
+  "min_seite": 0
+ },
+ "oberbaum": {
+  "name": "Ausschnitt_Oberbaumbruecke_East-Side-Gallery_1144x700m",
+  "bbox": [
+   393745,
+   5817775,
+   394889,
+   5818475
+  ],
+  "mitte_wgs84": [
+   52.503,
+   13.443
+  ],
+  "beschreibung": "Oberbaumbrucke, Spree und Mauerverlauf (East Side Gallery) zwischen Kreuzberg und Friedrichshain",
+  "herkunft": "von Claude ausgewahlt: viel Veranderung im Stadtbild und viele Jahrgange (zeitgeschichtlicher Ort)",
+  "min_seite": 0
+ },
+ "maerkisches-viertel": {
+  "name": "Ausschnitt_Maerkisches-Viertel_weit_2288x1400m",
+  "bbox": [
+   387521,
+   5828678,
+   389809,
+   5830078
+  ],
+  "mitte_wgs84": [
+   52.603,
+   13.356
+  ],
+  "beschreibung": "Markisches Viertel (Grosssiedlung ab 1963) mit Umgebung in Reinickendorf - doppelt so weiter Ausschnitt",
+  "herkunft": "von Claude ausgewahlt: viel Veranderung im Stadtbild und viele Jahrgange (zeitgeschichtlicher Ort)",
+  "min_seite": 1000
+ },
+ "mauer-mitte": {
+  "name": "Ausschnitt_Mauerverlauf-Mitte_sehr-weit_4576x2800m",
+  "bbox": [
+   387785,
+   5818265,
+   392361,
+   5821065
+  ],
+  "mitte_wgs84": [
+   52.516,
+   13.38
+  ],
+  "beschreibung": "Mauerverlauf durch die Mitte (Reichstag, Brandenburger Tor, Potsdamer Platz, Checkpoint Charlie) - vierfach weiter Ausschnitt",
+  "herkunft": "von Claude ausgewahlt: viel Veranderung im Stadtbild und viele Jahrgange (zeitgeschichtlicher Ort)",
+  "min_seite": 1500
+ },
+ "brandenburger-tor": {
+  "name": "Ausschnitt_Brandenburger-Tor_nah_572x350m",
+  "bbox": [
+   389651,
+   5819493,
+   390223,
+   5819843
+  ],
+  "mitte_wgs84": [
+   52.516,
+   13.378
+  ],
+  "beschreibung": "Pariser Platz mit Brandenburger Tor und dem Mauerverlauf - halber Ausschnitt",
+  "herkunft": "von Claude ausgewahlt: viel Veranderung im Stadtbild und viele Jahrgange (zeitgeschichtlicher Ort)",
+  "min_seite": 0
+ },
+ "bernauer-strasse": {
+  "name": "Ausschnitt_Bernauer-Strasse_sehr-nah_402x246m",
+  "bbox": [
+   390598,
+   5821662,
+   391000,
+   5821908
+  ],
+  "mitte_wgs84": [
+   52.5352,
+   13.39
+  ],
+  "beschreibung": "Bernauer Strasse mit dem ehemaligen Grenzstreifen (Gedenkstatte Berliner Mauer) - sehr naher Ausschnitt",
+  "herkunft": "von Claude ausgewahlt: viel Veranderung im Stadtbild und viele Jahrgange (zeitgeschichtlicher Ort)",
+  "min_seite": 0
+ }
+}

@@ -1,0 +1,86 @@
+/* stadt-schichten: Ergaenzungen zu den Divhunt-Klassen (Masse nach Figma-Frame 1728 x 1117).
+   --ssu / --ssw = 1 Entwurfs-Pixel (ssu: passt in Breite UND Hoehe, ssw: nur Breite) */
+:root{--ssu:min(.0578704vw,.0895255vh);--ssw:.0578704vw}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+html,body{scrollbar-width:none;-ms-overflow-style:none}
+html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
+
+/* ---- Startseite: Nummerierung */
+.ss-orte{counter-reset:ort}
+.ss-ort{counter-increment:ort}
+.ss-ort::before{content:counter(ort) ".";grid-column:2;grid-row:1;justify-self:end;align-self:start;font-family:"GT America",sans-serif;font-weight:700;font-size:clamp(10px,.694vw,16px);line-height:1.1;letter-spacing:.02em}
+@media (max-width:767px){.ss-ort::before{grid-column:1;justify-self:start}}
+
+/* ---- Startseite quer (ab 768 px): Einleitung und Orte nebeneinander; darunter bleibt es senkrecht */
+@media (min-width:768px){
+section.ss-start{display:flex;box-sizing:border-box;width:100%;height:100vh;height:100dvh;min-height:0;padding:0;overflow-x:auto;overflow-y:hidden;overscroll-behavior:none}
+section.ss-start>.ss-intro{flex:0 0 auto;align-self:flex-start}
+section.ss-start>.ss-orte{display:flex;flex:0 0 auto;align-items:center;gap:8vw;padding:0 24vw 0 6vw}
+section.ss-start .ss-ort{flex:0 0 auto;width:min(52vw,131vh);grid-template-columns:2.2vw minmax(0,1fr) min(31vw,78vh);margin:0;padding:0}
+section.ss-start .ss-ort::before{grid-column:1}
+section.ss-start .ss-ort-titel{grid-column:2}
+section.ss-start .ss-ort-foto{grid-column:3}
+section.ss-start .ss-ort-text{grid-column:1 / -1;padding-left:0}
+}
+@media (min-width:768px) and (max-width:991px){
+section.ss-start .ss-ort{width:76vw;grid-template-columns:24px minmax(0,1fr) 46vw}
+}
+
+/* ---- Projektseite: Jahresmarken (erzeugt das Skript). --bu = Unterkante des Bildes in der Buehne */
+.sm{position:absolute;left:0;top:0;width:0;height:100%;z-index:4;pointer-events:none;color:#000}
+.sm>i,.sm>b{position:absolute;display:block;margin:0}
+.sm-i{left:0;width:max(1.5px,calc(2*var(--ssu)));top:calc(var(--bu) - 188*var(--ssu));height:calc(188*var(--ssu));background:#000}
+.sm-m{left:0;box-sizing:border-box;width:max(3.5px,calc(4.5*var(--ssu)));top:var(--bu);height:calc(47*var(--ssu));border:solid #000;border-width:0 .5px}
+.sm-a{left:0;width:max(3px,calc(5*var(--ssu)));top:calc(var(--bu) + 47*var(--ssu));height:calc(147*var(--ssu));background:#000}
+.sm-kl{left:-.5px;width:1px;top:calc(var(--bu) + 75*var(--ssu));height:calc(40*var(--ssu));background:#000}
+.sm>b{writing-mode:vertical-rl;transform:rotate(180deg);font-family:"GT America",sans-serif;font-weight:700;line-height:1;white-space:nowrap}
+.sm-j{right:calc(18*var(--ssu));bottom:calc(100% - var(--bu) - 166*var(--ssu));font-size:max(22px,calc(40*var(--ssu)))}
+.sm.flip .sm-j{right:auto;left:calc(22*var(--ssu))}
+.sm-kj{left:-.5em;bottom:calc(100% - var(--bu) - 194*var(--ssu));font-size:calc(max(11px,16*var(--ssu))*var(--ss-k,1))}
+.sm.klein .sm-i,.sm.klein .sm-m,.sm.klein .sm-a,.sm.klein .sm-j,.sm:not(.klein) .sm-kl,.sm:not(.klein) .sm-kj{display:none}
+.sm.ohne .sm-kj{display:none}
+
+/* ---- Vollbild: Bild fuellt das Fenster, Jahre klein im weissen Feld, X oben rechts, Scrollen bleibt */
+html.ss-voll-an .ss-nav,html.ss-voll-an .ss-logo-fix{display:none}
+.ss-voll .ss-stage{z-index:40;background:#fff}
+.ss-voll .ss-figur{left:0;top:0;width:100%;height:100%;transform:none}
+.ss-voll .ss-leinwand{width:100%;height:100%;aspect-ratio:auto}
+.ss-voll .ss-p-text,.ss-voll .ss-p-titel,.ss-voll .ss-legende,.ss-voll .sm.klein{display:none}
+.ss-voll .sm-j{right:0;bottom:0;box-sizing:border-box;width:max(22px,calc(32*var(--ssu)));height:max(92px,calc(135*var(--ssu)));padding-top:max(36px,calc(56*var(--ssu)));line-height:max(22px,calc(32*var(--ssu)));font-size:max(14px,calc(20*var(--ssu)));background:#fff}
+.ss-voll .sm.flip .sm-j{right:auto;left:max(3px,calc(4*var(--ssu)))}
+.ssx-x{position:fixed;z-index:50;top:max(14px,calc(88*var(--ssu)));right:max(14px,calc(58*var(--ssw)));width:max(34px,calc(59*var(--ssu)));height:max(34px,calc(59*var(--ssu)));margin:0;padding:0;border:0;background:none;color:#fff;cursor:pointer}
+.ssx-x svg{display:block;width:100%;height:100%}
+.ss-stage>.ssx-x{display:none}
+.ss-voll .ss-stage>.ssx-x{display:block}
+
+/* ---- Mosaik-Uebersicht */
+.ssx-mosaik{position:fixed;z-index:20;top:0;right:0;bottom:0;left:0;overflow-y:auto;overscroll-behavior:contain;box-sizing:border-box;padding:calc(135*var(--ssw)) calc(30*var(--ssw)) calc(60*var(--ssw));background:#fff;outline:none}
+.ssx-mosaik::before{content:"";position:fixed;z-index:1;top:0;left:0;right:0;height:calc(110*var(--ssw));background:#fff}
+.ssx-mosaik>.ssx-x{color:#000;z-index:2;top:max(14px,calc(40*var(--ssw)))}
+.ssx-raster{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:calc(30*var(--ssw))}
+.ssx-raster figure{margin:0}
+.ssx-raster img{display:block;width:100%;height:auto;aspect-ratio:2500/1530;object-fit:cover;background:#e9e9e9}
+.ssx-raster figcaption{margin-top:6px;font-family:"GT America",sans-serif;font-weight:700;font-size:clamp(10px,.694vw,16px);line-height:1.1;letter-spacing:.02em;color:#000}
+.ss-schichten{display:none}
+
+@media (max-width:991px){.ssx-raster{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.ssx-mosaik{padding:110px 16px 40px}.ssx-mosaik::before{height:96px}}
+
+/* ---- Handy: Bild hochkant, Buehne fest (der Finger steuert die Zeitreise), Marken waagerecht */
+html.ss-lock,html.ss-lock body{overflow:hidden;height:100%;overscroll-behavior:none}
+html.ss-lock body{position:fixed;top:0;left:0;right:0;width:100%}
+html.ss-lock .ss-stage{position:fixed;top:0;right:0;bottom:0;left:0;height:auto;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+@media (max-width:767px){
+.ssx-raster{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ss-stage{--ssbw:min(70.7vw,calc((var(--ssh,1vh)*76.6 - 150px)*.6122))}
+.sm:not(.klein){width:100%;height:0}
+.sm-i{left:calc(var(--ssbw)*.584);width:calc(var(--ssbw)*.416);top:-1px;height:2px}
+.sm-m{display:none!important}
+.sm-a{left:var(--ssbw);right:12px;width:auto;top:-2.5px;height:5px}
+.sm>b.sm-j{writing-mode:horizontal-tb;transform:none;right:14px;left:auto;bottom:9px;font-size:30px}
+.sm-kl{top:auto;bottom:10px;height:26px}
+.sm-kj{bottom:40px;font-size:calc(13px*var(--ss-k,1))}
+.ss-voll .ss-leinwand-foto{width:calc(var(--ssh,1vh)*100);height:100vw}
+.ss-voll .sm>b.sm-j{width:auto;height:auto;padding:2px 4px;line-height:1.1;font-size:20px;right:14px;bottom:8px}
+.ss-voll .sm.flip>b.sm-j{top:8px;bottom:auto;right:auto;left:14px}
+}
